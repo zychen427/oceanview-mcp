@@ -1,0 +1,12 @@
+__pycache__/
+build/
+exports/
+*.pyc
+.venv/
+
+.env
+.env.*
+.codex/
+*.class
+*.jar
+*.log

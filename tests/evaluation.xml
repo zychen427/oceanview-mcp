@@ -1,0 +1,13 @@
+<evaluation>
+  <!-- 以配套 SIMULATED 样例的未改动模拟设置为基准。先读取 status 定位唯一采集源，再查询 spectrum。 -->
+  <qa_pair><question>当前唯一光谱采集节点所属设备的驱动短类名是什么？同时检查其缓存类型为 SpectrumData。</question><answer>DeviceSimulation</answer></qa_pair>
+  <qa_pair><question>读取当前模拟源的积分时间，换算为毫秒，返回数值。</question><answer>100</answer></qa_pair>
+  <qa_pair><question>按模拟器返回的波长和点数，计算首尾之间的平均间距，单位 nm。</question><answer>0.1953125</answer></qa_pair>
+  <qa_pair><question>查询首点与末点，计算模拟光谱首尾跨度，单位 nm。</question><answer>399.8046875</answer></qa_pair>
+  <qa_pair><question>查找启用的高斯光源中心波长对应的零基索引，读取该位置核实。</question><answer>1024</answer></qa_pair>
+  <qa_pair><question>从状态定位模拟节点，分片查询最后三个点。倒数第二个波长是多少 nm？</question><answer>779.609375</answer></qa_pair>
+  <qa_pair><question>在当前模拟源中，返回单帧平均的扫描次数。</question><answer>1</answer></qa_pair>
+  <qa_pair><question>读取模拟器数字化位数，计算理论量化等级总数。</question><answer>65536</answer></qa_pair>
+  <qa_pair><question>从唯一模拟光谱的坐标信息中确认强度单位。</question><answer>counts</answer></qa_pair>
+  <qa_pair><question>若每次取 256 点，覆盖该模拟源的全部波长索引需要多少次分片读取？</question><answer>8</answer></qa_pair>
+</evaluation>

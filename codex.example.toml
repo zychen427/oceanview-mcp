@@ -1,0 +1,9 @@
+[mcp_servers.oceanview]
+command = 'C:\Tools\oceanview-mcp\.venv\Scripts\python.exe'
+args = ['-X', 'utf8', 'C:\Tools\oceanview-mcp\server.py']
+startup_timeout_sec = 20
+tool_timeout_sec = 60
+
+[mcp_servers.oceanview.env]
+OV_JDK = 'C:\Tools\jdk-21'
+OV_HOME = 'C:\Program Files\OceanView\oceanview'
